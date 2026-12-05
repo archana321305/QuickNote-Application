@@ -1,0 +1,237 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6fb;
+    color: #252b42;
+    min-height: 100vh;
+}
+
+/* Main Container */
+.container {
+    max-width: 950px;
+    margin: auto;
+    padding: 40px 25px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #273469;
+    letter-spacing: -1px;
+}
+
+header h1 span {
+    color: #7562e8;
+}
+
+header p {
+    color: #777f96;
+    margin-top: 8px;
+    font-size: 16px;
+}
+
+/* Note Editor */
+.note-editor {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(30, 40, 90, 0.07);
+    margin-bottom: 40px;
+}
+
+.note-editor h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #273469;
+}
+
+/* Text Area */
+textarea {
+    width: 100%;
+    min-height: 160px;
+    padding: 18px;
+    border: 1px solid #dfe3ef;
+    border-radius: 12px;
+    outline: none;
+    resize: vertical;
+    font-family: inherit;
+    font-size: 15px;
+    color: #30364d;
+    background: #fafbff;
+    transition: 0.3s;
+}
+
+textarea:focus {
+    border-color: #7562e8;
+    box-shadow: 0 0 0 3px rgba(117, 98, 232, 0.12);
+}
+
+textarea::placeholder {
+    color: #a4a9b8;
+}
+
+/* Editor Footer */
+.editor-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 18px;
+}
+
+#charCount {
+    color: #8990a5;
+    font-size: 13px;
+}
+
+/* Save Button */
+button {
+    border: none;
+    background: linear-gradient(135deg, #7562e8, #5544c8);
+    color: white;
+    padding: 13px 28px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(85, 68, 200, 0.25);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Message */
+#message {
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Notes Section */
+.notes-section {
+    margin-top: 20px;
+}
+
+.notes-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.notes-heading h2 {
+    font-size: 24px;
+    color: #273469;
+}
+
+#noteCount {
+    background: #eae7ff;
+    color: #6552d5;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Notes Grid */
+#notesContainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Individual Note Card */
+.note-card {
+    background: white;
+    padding: 23px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(30, 40, 90, 0.05);
+    border-left: 4px solid #7562e8;
+    transition: 0.3s;
+    overflow-wrap: anywhere;
+}
+
+.note-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(30, 40, 90, 0.09);
+}
+
+.note-card p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #414861;
+    white-space: pre-wrap;
+}
+
+.note-date {
+    display: block;
+    margin-top: 18px;
+    font-size: 12px;
+    color: #9299ac;
+}
+
+/* Empty Message */
+.empty-message {
+    grid-column: 1 / -1;
+    text-align: center;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    color: #9299ac;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 60px;
+    color: #9ba1b2;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 650px) {
+
+    .container {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 34px;
+    }
+
+    .note-editor {
+        padding: 20px;
+    }
+
+    #notesContainer {
+        grid-template-columns: 1fr;
+    }
+
+    .editor-footer {
+        gap: 12px;
+    }
+
+    button {
+        padding: 12px 20px;
+    }
+}
